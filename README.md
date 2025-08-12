@@ -1,0 +1,1 @@
+# zoran-nft-trivita
